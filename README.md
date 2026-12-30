@@ -13,6 +13,8 @@
 本模板固定使用 **Node 24**；新版 `twikoo-netlify` 的现代入口要求
 Node.js **>= 22.12.0**。
 
+修改 `MONGODB_URI` 等环境变量后，需要重新部署才会生效。
+
 ## 不兼容升级说明
 
 新版模板已从旧的 CommonJS Functions v1 入口切换到 Modern Netlify Functions：
